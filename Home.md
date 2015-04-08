@@ -3,8 +3,8 @@ Welcome to the SeleniumDriverFramework wiki!
 
 Running a test suite:
 
-`C:\>mvn verify -DtestSuite=**/csr/**/*.java -Dselenium_browser=CH`
+`C:\>mvn verify -DtestSuite=**/google/**/*.java -Dselenium_browser=CH`
 
-Running a test suite:
+Running a single test:
 
-`C:\>mvn verify -DtestSuite=**/csr/bam/BAM0040_Modify_account_attributes.java -Dselenium_browser=CH`
+`C:\>mvn verify -DtestSuite=**/google/search/CHK001_GoogleSearch.java -Dselenium_browser=CH`
