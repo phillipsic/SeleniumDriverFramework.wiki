@@ -1,4 +1,4 @@
-/Welcome to the SeleniumDriverFramework wiki!
+Welcome to the SeleniumDriverFramework wiki!
 
 
 Running a test suite:
