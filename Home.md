@@ -8,3 +8,8 @@ Running a test suite:
 Running a single test:
 
 `C:\>mvn verify -DtestSuite=**/mercurytours/CHK001_RegisterUser.java -Dselenium_browser=CH`
+
+
+Jenkins Configuration:
+
+`verify -DtestSuite=**/mercurytours/*.java -Dselenium_browser=CH -Djenkins_server=true`
