@@ -16,4 +16,4 @@ Jenkins Configuration:
 
 With browserStack and different environment
 
-`verify -DtestSuite=**/docusign/*.java -Dselenium_browser=BS -Dselenium_os=Windows -Dselenium_osversion=7 -Dbrowserstack_browser=chrome -Dselenium_browerversion=latest -Dtest_environment=Pentalog.Test -Djenkins_server=true`
+`verify -DtestSuite=**/docusign/*.java -Dselenium_browser=BS -Dselenium_os=Windows -Dselenium_osversion=7 -Dbrowserstack_browser=chrome -Dselenium_browerversion=latest -Dtest_environment=ENV_2 -Djenkins_server=true`
